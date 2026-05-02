@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Index Page</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <body class="bg-gray-100">
+
+    <!-- 🔷 Navbar -->
+    <header class="bg-white shadow-md">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+        <!-- Logo -->
+        <h1>
+          <img src="img/logo.png" class="w-24" alt="">
+        </h1>
+
+        <!-- Search (hidden on mobile) -->
+        <input type="text" placeholder="Search..."
+          class="hidden md:block border rounded-full px-4 py-2 w-64 focus:outline-none">
+
+        <!-- Desktop Menu -->
+        <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+          <a href="index.html">Home</a>
+          <a href="shop.html">Shop</a>
+          <a href="offer.html">Offers</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+
+        <!-- Icons -->
+        <div class="hidden md:flex space-x-4 text-xl">
+          <span><a href="addtocart.html">🛒</a></span>
+          <span>❤️</span>
+          <span>👤</span>
+        </div>
+
+        <!-- 🔻 Mobile Menu Button -->
+        <button id="menuBtn" class="md:hidden text-2xl">
+          ☰
+        </button>
+
+      </div>
+
+      <!-- 🔻 Mobile Menu -->
+      <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 text-gray-700">
+        <a href="index.html" class="block">Home</a>
+        <a href="shop.html" class="block">Shop</a>
+        <a href="offer.html" class="block">Offers</a>
+        <a href="about.html" class="block">About</a>
+        <a href="contact.html" class="block">Contact</a>
+
+        <!-- Mobile Icons -->
+        <div class="flex space-x-4 text-xl pt-3">
+          <span><a href="addtocart.html">🛒</a></span>
+          <span>❤️</span>
+          <span>👤</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- JS -->
+    <script>
+      const btn = document.getElementById("menuBtn");
+      const menu = document.getElementById("mobileMenu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+    </script>
+<br>
+    <section>
+
+      <div class="relative max-w-6xl mx-auto overflow-hidden rounded-2xl">
+
+        <!-- Slides -->
+        <div id="slider" class="flex transition-transform duration-500">
+
+          <!-- Slide 1 -->
+          <div class="min-w-full relative">
+            <img src="img/slide_1.png" class="w-full h-[300px] object-cover">
+
+            <div class="absolute inset-0 flex items-center justify-between px-10">
+
+
+              <button class="bg-pink-600 text-white px-8 py-3 rounded-xl mt-[30px]">
+                Shop Now
+              </button>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="min-w-full relative">
+            <img src="img/slide_2.png" class="w-full h-[300px] object-cover">
+
+            <div class="absolute inset-0 flex items-center justify-between px-10">
+
+
+              <button class="bg-pink-600 text-white px-8 py-3 rounded-xl mt-[30px]">
+                Shop Now
+              </button>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="min-w-full relative">
+            <img src="img/slide_3.png" class="w-full h-[300px] object-cover">
+
+            <div class="absolute inset-0 flex items-center justify-between px-10">
+
+
+              <button class="bg-pink-600 text-white px-8 py-3 rounded-xl mt-[30px]">
+                Shop Now
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Left Arrow -->
+        <button onclick="prevSlide()" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/60 p-3 rounded-full">
+          ◀
+        </button>
+
+        <!-- Right Arrow -->
+        <button onclick="nextSlide()" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/60 p-3 rounded-full">
+          ▶
+        </button>
+
+      </div>
+
+      <script>
+        let index = 0;
+        const slider = document.getElementById("slider");
+        const totalSlides = slider.children.length;
+
+        function showSlide() {
+          slider.style.transform = `translateX(-${index * 100}%)`;
+        }
+
+        function nextSlide() {
+          index = (index + 1) % totalSlides;
+          showSlide();
+        }
+
+        function prevSlide() {
+          index = (index - 1 + totalSlides) % totalSlides;
+          showSlide();
+        }
+      </script>
+    </section>
+
+
+    <section class="max-w-7xl mx-auto px-4 py-10">
+
+      <!-- Title -->
+      <h1 class="text-center text-2xl md:text-3xl font-semibold mb-10">
+        Where Luxury Meets Skin Science
+      </h1>
+
+      <!-- Main Container -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+
+        <!-- Image Section -->
+        <div class="relative flex justify-center">
+
+          <!-- First Image -->
+          <img src="img/position1.webp" class="rounded-2xl w-60 max-w-sm h-40 md:h-46 object-cover" />
+
+          <!-- Second Image -->
+          <img src="img/position2.jpg"
+            class="hidden md:block absolute bottom-[-40px] right-[-20px] w-40 md:w-48 lg:w-56 h-32 md:h-40 rounded-2xl shadow-lg" />
+
+        </div>
+
+        <!-- Text Section -->
+        <div class="text-gray-700 text-center md:text-left px-2 md:px-0">
+          <p class="text-base md:text-lg leading-relaxed max-w-md mx-auto md:mx-0">
+            At Glowify, we believe oily skin deserves premium care.
+            Our dermatologist-tested formula blends advanced ingredients
+            with elegant skincare innovation — giving you confidence
+            without compromise.
+          </p>
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <section class="animate-[marquee_15s_linear_infinite]">
+      <div class="grid grid-cols-1 md:grid-cols-4 ld:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <div class="relative overflow-hidden rounded-xl">
+
+          <!-- Image -->
+          <img src="img/p1.png" class="w-[800] h-[300px] object-cover">
+
+          <!-- Overlay -->
+          <div class="absolute bottom-0 w-full bg-white/40 backdrop-blur-md p-4 text-center">
+            <h2 class="text-xl font-semibold">Charcoal Complex</h2>
+            <p class="text-sm text-gray-700">
+              Deep cleanses pores and removes impurities.
+            </p>
+          </div>
+
+        </div>
+        <!-- Card 2 -->
+        <div class="relative overflow-hidden rounded-xl">
+
+          <!-- Image -->
+          <img src="img/p2.png" class="w-[800] h-[300px] object-cover">
+
+          <!-- Overlay -->
+          <div class="absolute bottom-0 w-full bg-white/40 backdrop-blur-md p-4 text-center">
+            <h2 class="text-xl font-semibold">Charcoal Complex</h2>
+            <p class="text-sm text-gray-700">
+              Deep cleanses pores and removes impurities.
+            </p>
+          </div>
+
+        </div>
+        <!-- Card 3 -->
+        <div class="relative overflow-hidden rounded-xl">
+
+          <!-- Image -->
+          <img src="img/p3.png" class="w-[800] h-[300px] object-cover">
+
+          <!-- Overlay -->
+          <div class="absolute bottom-0 w-full bg-white/40 backdrop-blur-md p-4 text-center">
+            <h2 class="text-xl font-semibold">Charcoal Complex</h2>
+            <p class="text-sm text-gray-700">
+              Deep cleanses pores and removes impurities.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- Card 4 -->
+        <div class="relative overflow-hidden rounded-xl">
+
+          <!-- Image -->
+          <img src="img/p4.png" class="w-[800] h-[300px] object-cover">
+
+          <!-- Overlay -->
+          <div class="absolute bottom-0 w-full bg-white/40 backdrop-blur-md p-4 text-center">
+            <h2 class="text-xl font-semibold">Hyaluronic Acid</h2>
+            <p class="text-sm text-gray-700">
+              Provides hydration without heaviness.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <section>
+      <div class="max-w-7xl mx-auto px-4 py-10">
+
+        <!-- Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+
+          <!-- Card 1 -->
+          <div class="bg-white rounded-2xl shadow-md p-3 hover:shadow-xl transition">
+
+            <img src="img/1.png" class="mx-auto mb-4 h-60 w-60">
+
+            <h2 class="text-lg font-semibold">
+              Glow Matte Lipstick – Rose Bliss
+            </h2>
+
+            <p class="text-gray-600 mt-2 text-sm">
+              Ultra-smooth matte finish with long wear.
+            </p>
+
+            <p class="mt-2 text-yellow-500">⭐ 4.8 (214 Reviews)</p>
+            <p class="mt-1 font-medium">Price: ₹799</p>
+
+            <div class="flex items-center justify-between mt-4">
+              <button class="bg-pink-600 text-white px-4 py-2 rounded-lg hover:bg-pink-700 w-full">
+                Add to cart
+              </button>
+            </div>
+
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+            <img src="img/2.png" class="mx-auto mb-4 h-60 w-60">
+
+            <h2 class="text-lg font-semibold">Radiant Glow Serum</h2>
+            <p class="text-gray-600 mt-2 text-sm">
+              Brightens skin and boosts glow.
+            </p>
+
+            <p class="mt-2 text-yellow-500">⭐ 4.7</p>
+            <p class="mt-1 font-medium">Price: ₹1,299</p>
+
+            <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg">
+              Add to cart
+            </button>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+            <img src="img/3.png" class="mx-auto mb-4 h-60 w-60">
+
+            <h2 class="text-lg font-semibold">Velvet Touch Foundation</h2>
+            <p class="text-gray-600 mt-2 text-sm">
+              Lightweight flawless finish.
+            </p>
+
+            <p class="mt-2 text-yellow-500">⭐ 4.6</p>
+            <p class="mt-1 font-medium">Price: ₹1,099</p>
+
+            <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg">
+              Add to cart
+            </button>
+          </div>
+          <!-- Card 4 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+            <img src="img/4.png" class="mx-auto mb-4 h-60 w-60">
+
+            <h2 class="text-lg font-semibold">Velvet Touch Foundation</h2>
+            <p class="text-gray-600 mt-2 text-sm">
+              Lightweight flawless finish.
+            </p>
+
+            <p class="mt-2 text-yellow-500">⭐ 4.6</p>
+            <p class="mt-1 font-medium">Price: ₹1,099</p>
+
+            <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg">
+              Add to cart
+            </button>
+          </div>
+          <!-- Card 5 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+            <img src="img/5.png" class="mx-auto mb-4 h-60 w-60">
+
+            <h2 class="text-lg font-semibold">Velvet Touch Foundation</h2>
+            <p class="text-gray-600 mt-2 text-sm">
+              Lightweight flawless finish.
+            </p>
+
+            <p class="mt-2 text-yellow-500">⭐ 4.6</p>
+            <p class="mt-1 font-medium">Price: ₹1,099</p>
+
+            <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg">
+              Add to cart
+            </button>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="bg-white rounded-2xl shadow-md p-6 hover:shadow-xl transition">
+            <img src="img/6.png" class="mx-auto mb-4 h-60 w-60">
+
+            <h2 class="text-lg font-semibold">Velvet Touch Foundation</h2>
+            <p class="text-gray-600 mt-2 text-sm">
+              Lightweight flawless finish.
+            </p>
+
+            <p class="mt-2 text-yellow-500">⭐ 4.6</p>
+            <p class="mt-1 font-medium">Price: ₹1,099</p>
+
+            <button class="mt-4 w-full bg-pink-600 text-white py-2 rounded-lg">
+              Add to cart
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white-100 py-12 relative">
+
+      <!-- Title -->
+      <h2 class="text-center text-2xl md:text-3xl font-semibold mb-10">
+        Top Categories
+      </h2>
+
+      <!-- Slider Wrapper -->
+      <div class="relative max-w-7xl mx-auto px-4">
+
+        <!-- Scroll Container -->
+        <div id="slider" class="flex gap-8 overflow-hidden scroll-smooth">
+
+          <!-- Card -->
+          <div class="min-w-[250px] bg-white rounded-2xl shadow-lg p-6 text-center">
+            <img src="img/c1.png" class="mx-auto mb-4">
+            <h3 class="font-semibold">Lipsticks</h3>
+            <p class="text-gray-500 text-sm">Vibrant & Bold Color</p>
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-xl">
+              Shop Now
+            </button>
+          </div>
+
+          <div class="min-w-[250px] bg-white rounded-2xl shadow-lg p-6 text-center">
+            <img src="img/c2.png" class="mx-auto mb-4">
+            <h3 class="font-semibold">Skincare</h3>
+            <p class="text-gray-500 text-sm">Hydrating essentials</p>
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-xl">
+              Shop Now
+            </button>
+          </div>
+
+          <div class="min-w-[250px] bg-white rounded-2xl shadow-lg p-6 text-center">
+            <img src="img/c3.png" class="mx-auto mb-4">
+            <h3 class="font-semibold">Eye Makeup</h3>
+            <p class="text-gray-500 text-sm">Shadows & Liners</p>
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-xl">
+              Shop Now
+            </button>
+          </div>
+
+          <div class="min-w-[250px] bg-white rounded-2xl shadow-lg p-6 text-center">
+            <img src="img/c4.png" class="mx-auto mb-4">
+            <h3 class="font-semibold">Hair care</h3>
+            <p class="text-gray-500 text-sm">Shampoos & Oils</p>
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-xl">
+              Shop Now
+            </button>
+          </div>
+
+          <!-- Hidden initially (but scrollable) -->
+          <div class="min-w-[250px] bg-white rounded-2xl shadow-lg p-6 text-center">
+            <img src="img/c5.png" class="mx-auto mb-4">
+            <h3 class="font-semibold">Makeup</h3>
+            <p class="text-gray-500 text-sm">Shampoos & Oils</p>
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-xl">
+              Shop Now
+            </button>
+          </div>
+
+          <div class="min-w-[250px] bg-white rounded-2xl shadow-lg p-6 text-center">
+            <img src="img/c6.png" class="mx-auto mb-4">
+            <h3 class="font-semibold">Hair</h3>
+            <p class="text-gray-500 text-sm">Shampoos & Oils</p>
+            <button class="mt-4 bg-pink-600 text-white px-6 py-2 rounded-xl">
+              Shop Now
+            </button>
+          </div>
+
+        </div>
+
+        <!-- Right Arrow -->
+        <button onclick="slideRight()"
+          class="absolute right-0 top-1/2 -translate-y-1/2 bg-pink-200 p-3 rounded-full shadow">
+          ➤
+        </button>
+
+        <!-- Left Arrow (optional) -->
+        <button onclick="slideLeft()"
+          class="absolute left-0 top-1/2 -translate-y-1/2 bg-pink-200 p-3 rounded-full shadow">
+          ◀
+        </button>
+
+      </div>
+    </section>
+    <script>
+      const slider = document.getElementById("slider");
+
+      function slideRight() {
+        slider.scrollBy({
+          left: 300,
+          behavior: "smooth"
+        });
+      }
+
+      function slideLeft() {
+        slider.scrollBy({
+          left: -300,
+          behavior: "smooth"
+        });
+      }
+    </script>
+
+
+
+
+
+    <section class="max-w-7xl mx-auto py-20 px-6 grid md:grid-cols-2 gap-10 items-center">
+
+      <!-- LEFT IMAGE -->
+      <div class="relative flex justify-center">
+
+        <!-- Pink Background Shape -->
+        <div class="absolute w-[450px] h-[450px] bg-[url('img/bg3.png')] animate-spin-slow"></div>
+
+        <!-- Image -->
+        <img src="img/ChatGPT Image Feb 23, 2026, 11_02_27 AM.png"
+          class="relative w-[600px] h-[470px] bg-cover bg-center bg-no-repea" alt="">
+      </div>
+
+
+      <!-- RIGHT CONTENT -->
+      <div class="space-y-6">
+
+        <!-- Item 1 -->
+        <div
+          class=" w-[300px] fade-up delay-1 relative border-2 border-pink-300 rounded-full px-6 py-4 flex items-center justify-center bg-pink-100 shadow-md">
+          <span class="absolute -left-6 text-pink-500 font-bold text-xl">01</span>
+          <p class="text-lg font-medium">Clean Beauty Promise</p>
+        </div>
+
+        <!-- Item 2 -->
+        <div
+          class=" w-[300px] fade-up delay-2 relative border-2 border-pink-300 rounded-full px-6 py-4 flex items-center justify-center bg-pink-100 shadow-md ml-12">
+          <span class="absolute -right-6 text-pink-500 font-bold text-xl">02</span>
+          <p class="text-lg font-medium">Proven Results</p>
+        </div>
+
+        <!-- Item 3 -->
+        <div
+          class=" w-[300px] fade-up delay-3 relative border-2 border-pink-300 rounded-full px-6 py-4 flex items-center justify-center bg-pink-100 shadow-md ml-12">
+          <span class="absolute -right-6 text-pink-500 font-bold text-xl">03</span>
+          <p class="text-lg font-medium">Expert Formulated</p>
+        </div>
+
+        <!-- Item 4 -->
+        <div
+          class=" w-[300px] fade-up delay-4 relative border-2 border-pink-300 rounded-full px-6 py-4 flex items-center justify-center bg-pink-100 shadow-md ">
+          <span class="absolute -left-6 text-pink-500 font-bold text-xl">04</span>
+          <p class="text-lg font-medium">Sustainable Beauty</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section>
+      <div>
+        <img src="img/ho1.png" alt="">
+      </div>
+    </section>
+
+
+
+
+    <footer class="bg-gradient-to-r from-pink-400 to-pink-600 text-white">
+      <div class="max-w-7xl mx-auto px-6 py-12">
+
+        <!-- Grid Layout -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+          <!-- 🔷 Logo + Address -->
+          <div class="text-center md:text-left">
+            <div class="flex justify-center md:justify-start">
+              <div class="bg-white rounded-full p-4 w-32 h-32 flex items-center justify-center">
+                <img src="img/logo.png" class="w-24" alt="">
+              </div>
+            </div>
+
+            <p class="mt-6 text-sm leading-relaxed">
+              3rd Floor, Valasaravakam,<br>
+              Chennai - 600800
+            </p>
+          </div>
+
+          <!-- 🔷 Quick Links -->
+          <div>
+            <h2 class="text-xl font-semibold mb-4">Quick Links</h2>
+            <ul class="space-y-2">
+              <li><a href="#" class="hover:underline">Shop</a></li>
+              <li><a href="#" class="hover:underline">New Arrivals</a></li>
+              <li><a href="#" class="hover:underline">Offers</a></li>
+            </ul>
+          </div>
+
+          <!-- 🔷 Support -->
+          <div>
+            <h2 class="text-xl font-semibold mb-4">Support</h2>
+            <ul class="space-y-2">
+              <li><a href="#" class="hover:underline">About</a></li>
+              <li><a href="#" class="hover:underline">Contact</a></li>
+              <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+              <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <!-- 🔷 Social Media -->
+          <div>
+            <h2 class="text-xl font-semibold mb-4">Social Media</h2>
+            <div class="flex space-x-4 justify-center md:justify-start text-2xl">
+              <img src="img/social media links 3.png" alt="">
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Bottom -->
+        <div class="mt-10 text-center text-sm border-t border-white/30 pt-4">
+          © 2026 Glowify. All rights reserved.
+        </div>
+
+      </div>
+    </footer>
+
+  </body>
+</body>
+
+</html>

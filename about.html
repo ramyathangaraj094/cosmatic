@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AboutPage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+   <body class="bg-gray-100">
+      <!-- 🔷 Navbar -->
+        <header class="bg-white shadow-md">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+                <!-- Logo -->
+                <h1>
+                    <img src="img/logo.png" class="w-24" alt="">
+                </h1>
+
+                <!-- Search (hidden on mobile) -->
+                <input type="text" placeholder="Search..."
+                    class="hidden md:block border rounded-full px-4 py-2 w-64 focus:outline-none">
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="offer.html">Offers</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <!-- Icons -->
+                <div class="hidden md:flex space-x-4 text-xl">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+
+                <!-- 🔻 Mobile Menu Button -->
+                <button id="menuBtn" class="md:hidden text-2xl">
+                    ☰
+                </button>
+
+            </div>
+
+            <!-- 🔻 Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 text-gray-700">
+                <a href="index.html" class="block">Home</a>
+                <a href="shop.html" class="block">Shop</a>
+                <a href="offer.html" class="block">Offers</a>
+                <a href="about.html" class="block">About</a>
+                <a href="contact.html" class="block">Contact</a>
+
+                <!-- Mobile Icons -->
+                <div class="flex space-x-4 text-xl pt-3">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- JS -->
+        <script>
+            const btn = document.getElementById("menuBtn");
+            const menu = document.getElementById("mobileMenu");
+
+            btn.addEventListener("click", () => {
+                menu.classList.toggle("hidden");
+            });
+        </script>
+
+<!--section 1-->
+
+    <div class="max-w-6xl mx-auto mt-20 px-4 bg-[url('img/about1.png')]">
+        <div class="p-10 text-center">
+            <h1 class="text-2xl font-semibold">The Art Of Radiant Skin</h1>
+            <p class="text-lg mt-5">The legacy of timeless beauty and scientific precision,crafted for the <br> modern
+                connoisseur</p>
+        </div>
+    </div>
+
+    <!--section 2-->
+    <div class="max-w-7xl mx-auto mt-20 px-4">
+
+        <div class=" grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2 mt-10  gap-15">
+            <div class="max-w-6xl">
+                <h1 class="text-2xl font-semibold mt-10">Our Story</h1>
+                <p class="mt-5">At Glowify, beauty is more than makeup - it's confidence, self-expression, and
+                    self-love.</p>
+                <p>We create high-quality, skin-friendly cosmetics designed to enhance your natural glow. Every product
+                    is crafted with care, combining modern beauty trends with premium ingredients to deliver
+                    long-lasting results.</p>
+                <h1 class="text-2xl font-semibold mt-10">Our Mission</h1>
+                <p class="mt-5">To make beauty accessible, empowering, and effortless for everyone.</p>
+                <p>From bold lip shades to everyday essentials, our collections are designed to suit every skin tone and
+                    style. We believe that beauty should feel comfortable, look stunning, and inspire confidence.</p>
+            </div>
+            <div class="mt-10">
+                <img src="img/about2.png" class="rounded-2xl" alt="">
+            </div>
+        </div>
+    </div>
+    <!--section 3-->
+    <div class="max-w-6xl mx-auto mt-20 px-4">
+        <h1 class="text-3xl font-semibold text-center">Our Core Value</h1>
+        <div class=" grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 mt-10  gap-15">
+            <div class="border bg-pink-500 p-10  text-center rounded-2xl">
+                <h1 class="text-2xl text-white font-semibold">Premium Quality</h1>
+                <p class="text-white text-base ">We create high-performance beauty products with carefully selected,
+                    skin- loving ingredients.</p>
+
+            </div>
+            <div class="border bg-pink-500 p-10 text-center rounded-2xl">
+                <h1 class="text-2xl text-white font-semibold">Empowered Confidence</h1>
+                <p class="text-white text-base ">Our mission is to inspire confidence and celebrate individuality
+                    through every shade.</p>
+
+            </div>
+            <div class="border bg-pink-500 p-10 text-center rounded-2xl">
+                <h1 class="text-2xl text-white font-semibold">Ethical Beauty</h1>
+                <p class="text-white text-base ">Cruelty-free, responsible , and committed to sustainable pratices.</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!--section 4-->
+    <div class="max-w-6xl mx-auto mt-20 px-4">
+
+        <div class=" grid grid-cols-1 sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-2 mt-10  ">
+            <div class="max-w-6xl">
+                <img src="img/about3.avif" class="rounded-2xl w-1/2 h-70" alt="">
+
+            </div>
+            <div class="mt-10">
+                <h1 class="font-semibold text-2xl">Meet the Founder</h1>
+                <h3 class="mt-5">Behind every shade, there is a story.</h3>
+                <h3>Elena started this brand with a simple vision to create beauty products that combine luxury,
+                    performance, and confidence. With a passion for skincare and makeup innovation, she believed that
+                    every woman deserves products that enhance natural beauty without compromise.</h3>
+                <h3>What began as a dream soon became a mission:</h3>
+                <h3>To design high-quality, cruelty-free cosmetics that empower individuals to express themselves
+                    fearlessly.</h3>
+                <h3>Her dedication to excellence, detail, and modern beauty trends continues to shape every product we
+                    create.
+                </h3>
+            </div>
+        </div>
+    </div>
+    <!--section 5-->
+    <div class="max-w-6xl mx-auto mt-20 px-4">
+        <div class="bg-pink-200 text-center p-10  ">
+            <h1 class="text-xl font-semibold">Our Unwavering Commitment</h1>
+            <p class="text-base mt-3">At our core, we are dedicated to delivering beauty without compromise.
+
+                We are committed to creating high-quality, skin-friendly products that combine innovation, safety, and
+                performance.
+
+                Every formula is thoughtfully developed to ensure comfort, long-lasting wear, and visible results.
+
+                View sustainability Report</p>
+            <button class="text-base mt-5 text-center text-white px-8 py-2 rounded-2xl  bg-pink-600">View sustainability
+                Repory</button>
+
+        </div>
+    </div>
+
+        <footer class="bg-gradient-to-r from-pink-400 to-pink-600 text-white">
+            <div class="max-w-7xl mx-auto px-6 py-12">
+
+                <!-- Grid Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                    <!-- 🔷 Logo + Address -->
+                    <div class="text-center md:text-left">
+                        <div class="flex justify-center md:justify-start">
+                            <div class="bg-white rounded-full p-4 w-32 h-32 flex items-center justify-center">
+                                <img src="img/logo.png" class="w-24" alt="">
+                            </div>
+                        </div>
+
+                        <p class="mt-6 text-sm leading-relaxed">
+                            3rd Floor, Valasaravakam,<br>
+                            Chennai - 600800
+                        </p>
+                    </div>
+
+                    <!-- 🔷 Quick Links -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Quick Links</h2>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:underline">Shop</a></li>
+                            <li><a href="#" class="hover:underline">New Arrivals</a></li>
+                            <li><a href="#" class="hover:underline">Offers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Support -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Support</h2>
+                        <ul class="space-y-2">
+                            <li><a href="about.html" class="hover:underline">About</a></li>
+                            <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                            <li><a href="terms.html" class="hover:underline">Terms & Conditions</a></li>
+                            <li><a href="privacy.html" class="hover:underline">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Social Media -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Social Media</h2>
+                        <div class="flex space-x-4 justify-center md:justify-start text-2xl">
+                            <img src="img/social media links 3.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bottom -->
+                <div class="mt-10 text-center text-sm border-t border-white/30 pt-4">
+                    © 2026 Glowify. All rights reserved.
+                </div>
+
+            </div>
+        </footer>
+
+    </body>
+
+
+</html>

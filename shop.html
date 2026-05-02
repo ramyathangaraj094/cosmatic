@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <body class="bg-gray-100">
+
+        <!-- 🔷 Navbar -->
+          <header class="bg-white shadow-md">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+                <!-- Logo -->
+                <h1>
+                    <img src="img/logo.png" class="w-24" alt="">
+                </h1>
+
+                <!-- Search (hidden on mobile) -->
+                <input type="text" placeholder="Search..."
+                    class="hidden md:block border rounded-full px-4 py-2 w-64 focus:outline-none">
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="offer.html">Offers</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <!-- Icons -->
+                <div class="hidden md:flex space-x-4 text-xl">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+
+                <!-- 🔻 Mobile Menu Button -->
+                <button id="menuBtn" class="md:hidden text-2xl">
+                    ☰
+                </button>
+
+            </div>
+
+            <!-- 🔻 Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 text-gray-700">
+                <a href="index.html" class="block">Home</a>
+                <a href="shop.html" class="block">Shop</a>
+                <a href="offer.html" class="block">Offers</a>
+                <a href="about.html" class="block">About</a>
+                <a href="contact.html" class="block">Contact</a>
+
+                <!-- Mobile Icons -->
+                <div class="flex space-x-4 text-xl pt-3">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- JS -->
+        <script>
+            const btn = document.getElementById("menuBtn");
+            const menu = document.getElementById("mobileMenu");
+
+            btn.addEventListener("click", () => {
+                menu.classList.toggle("hidden");
+            });
+        </script>
+
+<section>
+  <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+
+    <!-- Sidebar -->
+    <div class="bg-white p-5 rounded-xl shadow">
+      <h2 class="text-lg font-semibold mb-4 flex items-center gap-2">
+        ⚙️ Filter
+      </h2>
+
+      <div class="space-y-3">
+        <div class="bg-gray-100 p-3 rounded flex justify-between">
+          Brand <span>⌄</span>
+        </div>
+        <div class="bg-gray-100 p-3 rounded flex justify-between">
+          Color <span>⌄</span>
+        </div>
+        <div class="bg-gray-100 p-3 rounded flex justify-between">
+          Discount <span>⌄</span>
+        </div>
+        <div class="bg-gray-100 p-3 rounded flex justify-between">
+          Price <span>⌄</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Products Section -->
+    <div class="md:col-span-3">
+
+      <!-- Header -->
+      <div class="flex justify-between items-center mb-4">
+        <h1 class="text-2xl font-semibold">Lipsticks</h1>
+        <button class="border px-4 py-2 rounded-lg">
+          Price: L-H ☰
+        </button>
+      </div>
+
+      <!-- Product Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- Card 1 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+      <br><br><br>
+          <img src="img/shopping.webp" class="mx-auto mb-4 h-90 w-80">
+
+          <h3 class="font-semibold">PLIX</h3>
+          <p class="text-sm text-gray-600">
+            Watermelon Hydrogel Under Eye Patches
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <img src="img/shopping (1).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Lakme</h3>
+          <p class="text-sm text-gray-600">
+            Eye Makeup Set
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹799</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <img src="img/shopping (2).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Minimalist</h3>
+          <p class="text-sm text-gray-600">
+            Eye Cream
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+         <!-- Card 4 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <img src="img/shopping (3).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Minimalist</h3>
+          <p class="text-sm text-gray-600">
+            Eye Cream
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+         <!-- Card 5 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <br>
+          <img src="img/shopping (4).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Minimalist</h3>
+          <p class="text-sm text-gray-600">
+            Eye Cream
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+         <!-- Card 6 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <br><br>
+          <img src="img/shopping (5).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Minimalist</h3>
+          <p class="text-sm text-gray-600">
+            Eye Cream
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+         <!-- Card 7 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition"><br>
+          <img src="img/shopping (6).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Minimalist</h3>
+          <p class="text-sm text-gray-600">
+            Eye Cream
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+         <!-- Card 8 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <img src="img/shopping (7).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Minimalist</h3>
+          <p class="text-sm text-gray-600">
+            Eye Cream
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+         <!-- Card 9 -->
+        <div class="bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+          <img src="img/shopping (8).webp" class="mx-auto mb-4 h-50 w-80">
+
+          <h3 class="font-semibold">Minimalist</h3>
+          <p class="text-sm text-gray-600">
+            Eye Cream
+          </p>
+
+          <p class="text-yellow-500 mt-2">⭐ 4.8 (214 Reviews)</p>
+          <p class="mt-1 font-medium">Price: ₹749</p>
+
+          <div class="flex items-center justify-between mt-4">
+            <button class="bg-pink-600 text-white px-4 py-2 rounded-lg">
+              Add to cart
+            </button>
+            <button class="border p-2 rounded-full">❤️</button>
+          </div>
+        </div>
+        
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <footer class="bg-gradient-to-r from-pink-400 to-pink-600 text-white">
+            <div class="max-w-7xl mx-auto px-6 py-12">
+
+                <!-- Grid Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                    <!-- 🔷 Logo + Address -->
+                    <div class="text-center md:text-left">
+                        <div class="flex justify-center md:justify-start">
+                            <div class="bg-white rounded-full p-4 w-32 h-32 flex items-center justify-center">
+                                <img src="img/logo.png" class="w-24" alt="">
+                            </div>
+                        </div>
+
+                        <p class="mt-6 text-sm leading-relaxed">
+                            3rd Floor, Valasaravakam,<br>
+                            Chennai - 600800
+                        </p>
+                    </div>
+
+                    <!-- 🔷 Quick Links -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Quick Links</h2>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:underline">Shop</a></li>
+                            <li><a href="#" class="hover:underline">New Arrivals</a></li>
+                            <li><a href="#" class="hover:underline">Offers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Support -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Support</h2>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:underline">About</a></li>
+                            <li><a href="#" class="hover:underline">Contact</a></li>
+                            <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+                            <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Social Media -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Social Media</h2>
+                        <div class="flex space-x-4 justify-center md:justify-start text-2xl">
+                            <img src="img/social media links 3.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bottom -->
+                <div class="mt-10 text-center text-sm border-t border-white/30 pt-4">
+                    © 2026 Glowify. All rights reserved.
+                </div>
+
+            </div>
+        </footer>
+
+    </body>
+</body>
+
+</html>

@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addtocart</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <body class="bg-gray-100">
+
+         <header class="bg-white shadow-md">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+                <!-- Logo -->
+                <h1>
+                    <img src="img/logo.png" class="w-24" alt="">
+                </h1>
+
+                <!-- Search (hidden on mobile) -->
+                <input type="text" placeholder="Search..."
+                    class="hidden md:block border rounded-full px-4 py-2 w-64 focus:outline-none">
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="offer.html">Offers</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <!-- Icons -->
+                <div class="hidden md:flex space-x-4 text-xl">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+
+                <!-- 🔻 Mobile Menu Button -->
+                <button id="menuBtn" class="md:hidden text-2xl">
+                    ☰
+                </button>
+
+            </div>
+
+            <!-- 🔻 Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 text-gray-700">
+                <a href="index.html" class="block">Home</a>
+                <a href="shop.html" class="block">Shop</a>
+                <a href="offer.html" class="block">Offers</a>
+                <a href="about.html" class="block">About</a>
+                <a href="contact.html" class="block">Contact</a>
+
+                <!-- Mobile Icons -->
+                <div class="flex space-x-4 text-xl pt-3">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- JS -->
+        <script>
+            const btn = document.getElementById("menuBtn");
+            const menu = document.getElementById("mobileMenu");
+
+            btn.addEventListener("click", () => {
+                menu.classList.toggle("hidden");
+            });
+        </script>
+
+
+
+<section>
+  <!-- Title -->
+  <h1 class="text-2xl font-semibold mb-2">Your Cart</h1>
+  <p class="text-gray-500 mb-6">Review your selection Before Checkout (2 items)</p>
+
+  <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+    <!-- LEFT: Products -->
+   <div class="bg-white p-4 rounded-xl shadow flex gap-4 items-center cart-item">
+
+        <!-- Checkbox -->
+        <input type="checkbox" checked class="w-5 h-5 accent-pink-600">
+
+        <!-- Image -->
+        <img src="https://via.placeholder.com/80" class="rounded-lg">
+
+        <!-- Details -->
+        <div class="flex-1">
+            <h2 class="font-medium">Cream Luxe Finish - Lipstick</h2>
+            <p class="text-gray-500 text-sm">Shade - Rose Blush</p>
+            <button class="text-gray-400 text-sm mt-1">🗑 Remove</button>
+        </div>
+
+        <!-- Quantity -->
+        <div class="flex items-center bg-gray-200 rounded-full px-4 py-1 gap-3">
+            <button onclick="updateQty(this,-1)">-</button>
+            <span class="qty">1</span>
+            <button onclick="updateQty(this,1)">+</button>
+        </div>
+
+        <!-- Price -->
+        <div class="price text-gray-600">₹749</div>
+
+        <!-- Total -->
+        <div class="total font-medium">₹749</div>
+    </div>
+
+
+      <!-- Product 2 -->
+     <div class="bg-white p-4 rounded-xl shadow flex gap-4 items-center cart-item">
+
+        <!-- Checkbox -->
+        <input type="checkbox" checked class="w-5 h-5 accent-pink-600">
+
+        <!-- Image -->
+        <img src="https://via.placeholder.com/80" class="rounded-lg">
+
+        <!-- Details -->
+        <div class="flex-1">
+            <h2 class="font-medium">Cream Luxe Finish - Lipstick</h2>
+            <p class="text-gray-500 text-sm">Shade - Rose Blush</p>
+            <button class="text-gray-400 text-sm mt-1">🗑 Remove</button>
+        </div>
+
+        <!-- Quantity -->
+        <div class="flex items-center bg-gray-200 rounded-full px-4 py-1 gap-3">
+            <button onclick="updateQty(this,-1)">-</button>
+            <span class="qty">1</span>
+            <button onclick="updateQty(this,1)">+</button>
+        </div>
+
+        <!-- Price -->
+        <div class="price text-gray-600">₹749</div>
+
+        <!-- Total -->
+        <div class="total font-medium">₹749</div>
+    </div>
+
+    </div>
+
+    <!-- RIGHT: Summary -->
+    <div class="bg-white p-6 rounded-2xl shadow-lg border border-pink-100">
+
+        <h2 class="text-lg font-semibold mb-4">Order Summary</h2>
+
+        <p class="text-gray-500 mb-4">1 Item selected</p>
+
+        <div class="space-y-2 text-gray-600">
+            <div class="flex justify-between">
+                <span>Subtotal</span>
+                <span>₹749</span>
+            </div>
+
+            <div class="flex justify-between">
+                <span>Estimated Shipping</span>
+                <span>₹50</span>
+            </div>
+
+            <div class="flex justify-between">
+                <span>GST</span>
+                <span>₹50</span>
+            </div>
+        </div>
+
+        <hr class="my-4">
+
+        <div class="flex justify-between font-semibold text-lg">
+            <span>Total</span>
+            <span>₹849</span>
+        </div>
+      <!-- Button -->
+      <button class="mt-6 w-full bg-pink-600 text-white py-3 rounded-xl hover:bg-pink-700"
+  onclick="goToPage()">
+  Proceed to Checkout
+</button>
+
+    </div>
+
+  </div>
+</section>
+
+<script>
+function goToPage() {
+  window.location.href = "checkout.html";
+}
+</script>
+
+<script>
+function updateQty(btn, change) {
+  let card = btn.closest(".cart-item");
+
+  let qtyEl = card.querySelector(".qty");
+  let priceEl = card.querySelector(".price");
+  let totalEl = card.querySelector(".total");
+
+  let qty = parseInt(qtyEl.innerText);
+  qty += change;
+
+  if (qty < 1) qty = 1;
+
+  qtyEl.innerText = qty;
+
+  let price = parseInt(priceEl.innerText.replace("₹",""));
+  totalEl.innerText = "₹" + (price * qty);
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+        <footer class="bg-gradient-to-r from-pink-400 to-pink-600 text-white">
+            <div class="max-w-7xl mx-auto px-6 py-12">
+
+                <!-- Grid Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                    <!-- 🔷 Logo + Address -->
+                    <div class="text-center md:text-left">
+                        <div class="flex justify-center md:justify-start">
+                            <div class="bg-white rounded-full p-4 w-32 h-32 flex items-center justify-center">
+                                <img src="img/logo.png" class="w-24" alt="">
+                            </div>
+                        </div>
+
+                        <p class="mt-6 text-sm leading-relaxed">
+                            3rd Floor, Valasaravakam,<br>
+                            Chennai - 600800
+                        </p>
+                    </div>
+
+                    <!-- 🔷 Quick Links -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Quick Links</h2>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:underline">Shop</a></li>
+                            <li><a href="#" class="hover:underline">New Arrivals</a></li>
+                            <li><a href="#" class="hover:underline">Offers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Support -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Support</h2>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:underline">About</a></li>
+                            <li><a href="#" class="hover:underline">Contact</a></li>
+                            <li><a href="#" class="hover:underline">Terms & Conditions</a></li>
+                            <li><a href="#" class="hover:underline">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Social Media -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Social Media</h2>
+                        <div class="flex space-x-4 justify-center md:justify-start text-2xl">
+                            <img src="img/social media links 3.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bottom -->
+                <div class="mt-10 text-center text-sm border-t border-white/30 pt-4">
+                    © 2026 Glowify. All rights reserved.
+                </div>
+
+            </div>
+        </footer>
+
+    </body>
+</body>
+
+</html>
+

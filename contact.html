@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <body class="bg-gray-100">
+
+        <!-- 🔷 Navbar -->
+        <header class="bg-white shadow-md">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+                <!-- Logo -->
+                <h1>
+                    <img src="img/logo.png" class="w-24" alt="">
+                </h1>
+
+                <!-- Search (hidden on mobile) -->
+                <input type="text" placeholder="Search..."
+                    class="hidden md:block border rounded-full px-4 py-2 w-64 focus:outline-none">
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex space-x-6 text-gray-600 font-medium">
+                    <a href="index.html">Home</a>
+                    <a href="shop.html">Shop</a>
+                    <a href="offer.html">Offers</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+
+                <!-- Icons -->
+                <div class="hidden md:flex space-x-4 text-xl">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+
+                <!-- 🔻 Mobile Menu Button -->
+                <button id="menuBtn" class="md:hidden text-2xl">
+                    ☰
+                </button>
+
+            </div>
+
+            <!-- 🔻 Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden px-6 pb-4 space-y-3 text-gray-700">
+                <a href="index.html" class="block">Home</a>
+                <a href="shop.html" class="block">Shop</a>
+                <a href="offer.html" class="block">Offers</a>
+                <a href="about.html" class="block">About</a>
+                <a href="contact.html" class="block">Contact</a>
+
+                <!-- Mobile Icons -->
+                <div class="flex space-x-4 text-xl pt-3">
+                    <span><a href="addtocart.html">🛒</a></span>
+                    <span>❤️</span>
+                    <span>👤</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- JS -->
+        <script>
+            const btn = document.getElementById("menuBtn");
+            const menu = document.getElementById("mobileMenu");
+
+            btn.addEventListener("click", () => {
+                menu.classList.toggle("hidden");
+            });
+        </script>
+<br>
+ <!--section 1-->
+
+    <div class="max-w-6xl mx-auto  p-4 bg-[url('img/about1.png')] h-[400]">
+        <div class="mt-10  text-left">
+            <h1>Get In Touch</h1>
+            <p>Wheather you have a question about our formulas or your <br> recent order, out beautyexperts are here to
+                help.</p>
+        </div>
+    </div>
+
+    <!--section 2-->
+
+    <div class="max-w-6xl mx-auto p-6  grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- LEFT: Form -->
+        <div class="bg-white p-6 rounded-xl shadow ">
+            <h2 class="text-lg font-semibold  mb-4">Send a Message</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 mt-5 gap-4">
+                <div class="flex gap-6">
+                    <div>
+                        <h1 class="font-semibold">Full Name</h1>
+                        <input class="border p-2 px-6 mt-1  rounded" placeholder="Full Name">
+                    </div>
+                    <div>
+                        <h1 class="font-semibold">Email id</h1>
+                        <input class="border px-6 p-2 mt-1 rounded" placeholder="Email Id">
+                    </div>
+                </div>
+            </div>
+            <h1 class="font-semibold mt-6">Mobile No</h1>
+            <input class="border p-2 rounded w-1/2 mt-4" placeholder="Enter mobile number">
+            <h1 class="mt-5 font-semibold">Message</h1>
+            <textarea class="border p-2 rounded w-full mt-4" placeholder="Type here..."></textarea>
+
+            <button class="mt-4 bg-pink-500 text-white px-6 py-2 rounded-lg">
+                Send
+            </button>
+        </div>
+
+        <!-- RIGHT: Cards -->
+        <div class="space-y-4">
+
+            <div class="bg-white p-5 rounded-xl shadow">
+                <h3 class="font-semibold">Customer Services</h3>
+                <h1 class="mt-7">E-mail Us</h1>
+                <p class="text-sm ">support@gmail.com</p>
+                <h1 class="mt-7">Call Us</h1>
+                <p class="text-sm">+91-1234567890 <br> +91-1234567890</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl mt-15 shadow flex justify-between items-center">
+                <span>Track Your Order</span>
+                <span>➜</span>
+            </div>
+
+            <div class="bg-white p-4 rounded-xl mt-15 shadow flex justify-between items-center">
+                <span>Cancel Order</span>
+                <span>➜</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <footer class="bg-gradient-to-r from-pink-400 to-pink-600 text-white">
+            <div class="max-w-7xl mx-auto px-6 py-12">
+
+                <!-- Grid Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+
+                    <!-- 🔷 Logo + Address -->
+                    <div class="text-center md:text-left">
+                        <div class="flex justify-center md:justify-start">
+                            <div class="bg-white rounded-full p-4 w-32 h-32 flex items-center justify-center">
+                                <img src="img/logo.png" class="w-24" alt="">
+                            </div>
+                        </div>
+
+                        <p class="mt-6 text-sm leading-relaxed">
+                            3rd Floor, Valasaravakam,<br>
+                            Chennai - 600800
+                        </p>
+                    </div>
+
+                    <!-- 🔷 Quick Links -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Quick Links</h2>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="hover:underline">Shop</a></li>
+                            <li><a href="#" class="hover:underline">New Arrivals</a></li>
+                            <li><a href="#" class="hover:underline">Offers</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Support -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Support</h2>
+                        <ul class="space-y-2">
+                            <li><a href="about.html" class="hover:underline">About</a></li>
+                            <li><a href="contact.html" class="hover:underline">Contact</a></li>
+                            <li><a href="terms.html" class="hover:underline">Terms & Conditions</a></li>
+                            <li><a href="privacy.html" class="hover:underline">Privacy Policy</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- 🔷 Social Media -->
+                    <div>
+                        <h2 class="text-xl font-semibold mb-4">Social Media</h2>
+                        <div class="flex space-x-4 justify-center md:justify-start text-2xl">
+                            <img src="img/social media links 3.png" alt="">
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Bottom -->
+                <div class="mt-10 text-center text-sm border-t border-white/30 pt-4">
+                    © 2026 Glowify. All rights reserved.
+                </div>
+
+            </div>
+        </footer>
+
+    </body>
+</body>
+
+</html>
